@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+
+# Models (too large for GitHub — see README for download links)
+data/models/
+*.gguf
+
+# llama.cpp build (clone separately)
+llama.cpp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment (contains local paths)
+.env
