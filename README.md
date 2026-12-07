@@ -2,6 +2,8 @@
 
 **A persistent, graph-based AI memory system enabling long-term coherent conversations.**
 
+![ENGRAM architecture showing the chat pipeline, three memory tiers, and background memory maintenance](docs/engram-architecture.png)
+
 ---
 
 ## 1. Running the Demo
